@@ -1,0 +1,5 @@
+[32mINFO    [0m test_log:request_util.py:27 请求方式: post
+[32mINFO    [0m test_log:request_util.py:28 请求地址: https://restful-booker.herokuapp.com/auth
+[32mINFO    [0m test_log:request_util.py:29 请求参数: {'json': {'username': 'wrong', 'password': 'password123'}, 'headers': {'Cookie': 'token=6dcb2adf030c46f'}}
+[32mINFO    [0m test_log:request_util.py:33 响应状态码: 200
+[32mINFO    [0m test_log:request_util.py:34 响应结果: {"reason":"Bad credentials"}

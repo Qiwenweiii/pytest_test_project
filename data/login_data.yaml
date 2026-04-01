@@ -1,0 +1,31 @@
+- name: 正常登录
+  data:
+    username: admin
+    password: password123
+  expect_code: 200
+  expect_key: token
+
+- name: 密码错误
+  data:
+    username: admin
+    password: wrong
+  expect_code: 200
+  expect_key: reason
+
+- name: 用户名错误
+  data:
+    username: wrong
+    password: password123
+  expect_code: 200
+  expect_key: reason
+
+- name: 缺少password
+  data:
+    username: admin
+  expect_code: 200
+  expect_key: reason
+
+- name: 空参数
+  data: {}
+  expect_code: 200
+  expect_key: reason
