@@ -1,7 +1,7 @@
 import pytest
-from common.request_util import RequestUtil
 from common.yaml_util import YamlUtil
 from utils.assert_util import AssertUtil
+from api.booking_api import create_booking
 
 data = YamlUtil.read_yaml("data", "create_booking_data.yaml")
 
@@ -9,7 +9,8 @@ data = YamlUtil.read_yaml("data", "create_booking_data.yaml")
 @pytest.mark.booking
 @pytest.mark.parametrize("case", data)
 def test_create_booking(case):
-    response = RequestUtil().send_request(
+
+    response = create_booking(
         method=case["method"],
         url=case["url"],
         json=case["data"],

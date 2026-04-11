@@ -1,7 +1,7 @@
 import pytest
 from common.yaml_util import YamlUtil
-from common.request_util import RequestUtil
-from utils.assert_util import AssertUtil
+from common.assert_util import AssertUtil
+from api.login_api import login
 
 
 data = YamlUtil.read_yaml("data", "login_data.yaml")
@@ -10,10 +10,7 @@ data = YamlUtil.read_yaml("data", "login_data.yaml")
 @pytest.mark.login
 @pytest.mark.parametrize("case", data, ids=[item["name"] for item in data])
 def test_login(case):
-    url = "/auth"
-
-    res = RequestUtil.send_request(method="post", url=url, json=case["data"])
-
+    res = login(case["data"])
     res_json = res.json()
 
     # print("\n用例名称:", case["name"])
