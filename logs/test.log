@@ -325,3 +325,28 @@
 2026-04-11 18:49:46,093 | INFO | 请求参数: {'json': {'firstname': 'Jim', 'lastname': 'Brown', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2024-01-01', 'checkout': '2024-01-02'}, 'additionalneeds': 'Breakfast'}, 'headers': {'Content-Type': 'application/json', 'Cookie': 'token=15cf5f653760408'}}
 2026-04-11 18:49:47,214 | INFO | 响应状态码: 200
 2026-04-11 18:49:47,214 | INFO | 响应结果: {"bookingid":4721,"booking":{"firstname":"Jim","lastname":"Brown","totalprice":111,"depositpaid":true,"bookingdates":{"checkin":"2024-01-01","checkout":"2024-01-02"},"additionalneeds":"Breakfast"}}
+2026-04-11 19:12:42,002 | INFO | 请求方式: POST
+2026-04-11 19:12:42,005 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:12:42,005 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:13:22,008 | INFO | 请求方式: POST
+2026-04-11 19:13:22,009 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:13:22,009 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:14:17,535 | INFO | 请求方式: POST
+2026-04-11 19:14:17,535 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:14:17,535 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:15:07,464 | INFO | 请求方式: POST
+2026-04-11 19:15:07,465 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:15:07,465 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:15:25,951 | INFO | 请求方式: POST
+2026-04-11 19:15:25,952 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:15:25,952 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:16:26,756 | INFO | 请求方式: POST
+2026-04-11 19:16:26,756 | INFO | 请求地址: https://restful-booker.herokuapp.com/auth
+2026-04-11 19:16:26,757 | INFO | 请求参数: {'json': {'username': 'admin', 'password': 'password123'}, 'headers': {}}
+2026-04-11 19:16:28,641 | INFO | 响应状态码: 200
+2026-04-11 19:16:28,641 | INFO | 响应结果: {"token":"1c473b49fe2260d"}
+2026-04-11 19:16:28,645 | INFO | 请求方式: post
+2026-04-11 19:16:28,645 | INFO | 请求地址: https://restful-booker.herokuapp.com/booking
+2026-04-11 19:16:28,645 | INFO | 请求参数: {'json': {'firstname': 'Jim', 'lastname': 'Brown', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2024-01-01', 'checkout': '2024-01-02'}, 'additionalneeds': 'Breakfast'}, 'headers': {'Content-Type': 'application/json', 'Cookie': 'token=1c473b49fe2260d'}}
+2026-04-11 19:16:30,379 | INFO | 响应状态码: 200
+2026-04-11 19:16:30,380 | INFO | 响应结果: {"bookingid":2738,"booking":{"firstname":"Jim","lastname":"Brown","totalprice":111,"depositpaid":true,"bookingdates":{"checkin":"2024-01-01","checkout":"2024-01-02"},"additionalneeds":"Breakfast"}}

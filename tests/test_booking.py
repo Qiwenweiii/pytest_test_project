@@ -1,6 +1,6 @@
 import pytest
 from common.yaml_util import YamlUtil
-from utils.assert_util import AssertUtil
+from common.assert_util import AssertUtil
 from api.booking_api import create_booking
 
 data = YamlUtil.read_yaml("data", "create_booking_data.yaml")
